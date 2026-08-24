@@ -262,3 +262,7 @@ Work is tracked in the [issues](https://github.com/axeroofficialtournament-del/K
 
 Demo build — testnet only. Not legal, tax, securities, or investment advice.
 Real-estate tokenization requires qualified legal and compliance review.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md).
