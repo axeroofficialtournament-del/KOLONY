@@ -47,8 +47,8 @@ export async function Header() {
 
   return (
     <header className="sticky top-0 z-40 border-b border-zinc-200 bg-white/90 backdrop-blur">
-      <div className="mx-auto flex h-14 max-w-6xl items-center justify-between gap-4 px-4">
-        <div className="flex items-center gap-6">
+      <div className="mx-auto flex h-14 max-w-6xl items-center justify-between gap-2 px-4 sm:gap-4">
+        <div className="flex min-w-0 items-center gap-3 sm:gap-6">
           <Link href="/" className="flex items-center gap-2">
             <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-emerald-700 text-sm font-bold text-white">
               K
@@ -56,12 +56,11 @@ export async function Header() {
             <span className="text-base font-bold tracking-tight text-zinc-900">KOLONY</span>
           </Link>
           <span
-            className="inline-flex items-center gap-1.5 rounded-full bg-[#7D00FF]/10 px-2.5 py-1 text-xs font-semibold text-[#7D00FF] ring-1 ring-inset ring-[#7D00FF]/25"
+            className="hidden items-center gap-1.5 rounded-full bg-[#7D00FF]/10 px-2.5 py-1 text-xs font-semibold text-[#7D00FF] ring-1 ring-inset ring-[#7D00FF]/25 sm:inline-flex"
             title="Stellar network · testnet · USDC settlement · Soroban contracts"
           >
             <span className="h-1.5 w-1.5 rounded-full bg-[#7D00FF]" />
-            <span className="sm:hidden">Stellar</span>
-            <span className="hidden sm:inline">Stellar Testnet</span>
+            Stellar Testnet
           </span>
           <nav className="hidden items-center gap-1 md:flex">
             {(user && appLinks.length > 0 ? [...publicLinks, ...appLinks] : publicLinks).map(
@@ -86,7 +85,7 @@ export async function Header() {
           </nav>
         </div>
 
-        <div className="flex items-center gap-3">
+        <div className="flex shrink-0 items-center gap-2 sm:gap-3">
           {user ? (
             <>
               <WalletPill userId={user.id} />
